@@ -1,4 +1,4 @@
-# Styles guide
+# Style guide
 ## Palette
 * #52733B (dark green)
 * #84A45A (bright green)
