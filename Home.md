@@ -1,5 +1,4 @@
 # Stiles guide
-
 ***
 ## Palette
 * #52733B (dark green)
